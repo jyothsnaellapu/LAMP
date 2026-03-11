@@ -59,6 +59,8 @@ MARIADB > FLUSH PRIVILEGES;
 
 mysql < db-load-script.sql
 
+<<copy the script>>
+
 
 # Deploy and configure Web
 
